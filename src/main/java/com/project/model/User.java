@@ -34,4 +34,6 @@ public class User {
     private List<Issue>assignIssues=new ArrayList<>();
     
     private int projectSize;
+
+    
 }
